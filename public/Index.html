@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Manager</title>
+
+    <!-- Main CSS file -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Google Fonts: Inter -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <h1>🛒 Product Manager</h1>
+
+      <!-- Section to add a new product -->
+      <div class="card add-product">
+        <h2>Add a New Product</h2>
+        <div class="form-group">
+          <!-- Product name input -->
+          <input type="text" id="product-name" placeholder="Product Name" />
+          <!-- Product price input -->
+          <input type="number" id="product-price" placeholder="Price" />
+          <!-- Button to add product -->
+          <button onclick="addProduct()">Add</button>
+        </div>
+      </div>
+
+      <!-- Section to display available products -->
+      <div class="card product-list">
+        <h2>Available Products</h2>
+        <!-- Product list will be populated here -->
+        <ul id="products"></ul>
+      </div>
+    </div>
+
+    <!-- Main JavaScript file -->
+    <script src="script.js"></script>
+  </body>
+</html>
